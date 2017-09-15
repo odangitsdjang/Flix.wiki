@@ -8,10 +8,10 @@ An app to view beautiful high quality pictures for professionals.
 
 * [MVP list](testing)
 * [Schema](#somewheredownthere)
-* [Routes](#multi-liner)
+* [Routes](routes)
 * [Sample State]
 * [Component Hierarchy]
-* [Wireframes]
+* [Wireframes](#multi-liner)
 
 
 testing 
