@@ -1,15 +1,18 @@
 ```
 {
   entities: {
-    pictures: {
+    pix: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
+        caption: "bluebirds like blueberries",
         author_id: 11,
         likes: 12,
         image_url: "urlfromassets",
-        // current_user_likes allows us to know whether to post or delete a user's like!
-        current_user_likes: false
+        current_user_likes: false,
+        /* BONUS 
+        tags: ["fruits", "blueberry"],
+        comment_ids: [1,10,15]
+         */
       },
       2: {
         id: 2,
@@ -18,6 +21,10 @@
         image_url: "anotherurlfromassets",
         likes: 45,
         current_user_likes: true
+        /* BONUS 
+        tags: ["fruits", "blueberry"],
+        comment_ids: [1,10,15]
+         */
       },
       3: {
         id: 3,
@@ -26,6 +33,10 @@
         image_url: "wowurlfromassets",
         likes: 16,
         current_user_likes: true
+        /* BONUS 
+        tags: ["fruits", "blueberry"],
+        comment_ids: [1,10,15]
+         */
       }
     },
     users: {
@@ -44,6 +55,7 @@
         username: "blue_toucan",
         img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
+
     }
   },
   ui: {
@@ -52,6 +64,7 @@
   errors: {
     login: ["Incorrect username/password combination"],
     pxForm: ["Form body cannot be blank"],
+    uploadPix: ["Invalid picture form"]
   },
   session: {
     id: 57,
