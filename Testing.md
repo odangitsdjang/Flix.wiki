@@ -6,6 +6,6 @@
 6. Home Feed
 7. Profile Page
 
--Bonus: Tags
--Bonus: Discover
--Bonus: Notifications
+*Bonus: Tags
+*Bonus: Discover
+*Bonus: Notifications
