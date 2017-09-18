@@ -4,6 +4,7 @@ users
 |-----------------|-----------|------------------------------|
 | id              | integer   | not null, primary key        |
 | username        | string    | not null, indexed            |
+| status          | string    |                              |
 | email           | string    | not null, indexed, unique    |
 | img_url         | string    | not null (will have default) |
 | password_digest | string    | not null                     |
