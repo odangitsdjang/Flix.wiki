@@ -6,7 +6,7 @@ An app to view beautiful high quality pictures for professionals.
 
 [ilovepictures heroku](https://github.com/odangitsdjang/ilovepictures/wiki/) NOT AVAILABLE YET
 
-* [MVP list](testing)
+* [MVP list](mvp-list)
 * [Schema](schema)
 * [Routes](routes)
 * [Sample State](sample-state)
