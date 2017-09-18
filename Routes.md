@@ -12,8 +12,12 @@ API Endpoints
 * `GET /api/pix`       - returns information on all pictures
 * `GET /api/pix/:id`   - returns information on a specific picture
 * `POST /api/pix`      - create a new picture, and return new picture information
-* `DELETE /api/pix/:id - delete a picture
+* `DELETE /api/pix/:id` - delete a picture
 
 **`follows`**
 * `POST /api/follows`      - Create a new entry in following table, with a follower_id, followed_id
-* `DELETE /api/follows/:id - delete the follow (must give followed_id, follower_id in the ajax request to find the correct :id)
+* `DELETE /api/follows/:id` - delete the follow (must give followed_id, follower_id in the ajax request to find the correct :id)
+
+**`session`**
+* `POST /api/session`   - log in 
+* `DELETE /api/session` - log out
