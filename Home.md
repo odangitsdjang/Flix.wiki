@@ -9,6 +9,6 @@ An app to view beautiful high quality pictures for professionals.
 * [MVP list](testing)
 * [Schema](schema)
 * [Routes](routes)
-* [Sample State](sample state)
-* [Component Hierarchy](component hierarchy)
+* [Sample State](sample-state)
+* [Component Hierarchy](component-hierarchy)
 * [Wireframes](wireframes)
