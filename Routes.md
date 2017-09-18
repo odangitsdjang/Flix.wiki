@@ -47,6 +47,6 @@ likes
 | pix_id      | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-* ```user_id references users
-* ```pix_id``` references pix
-* index on [:pix_id, :user_id], unique: true
+* `user_id` references users
+* `pix_id` references pix
+* index on `[:pix_id, :user_id], unique: true`
