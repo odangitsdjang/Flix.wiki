@@ -45,7 +45,8 @@
   * Route: /#/login and /#/signup
   * State: `errors.login`
 
-**BONUS** 
+
+# BONUS
 ## Discover
 * `DiscoverIndexContainer` + `DiscoverIndex` + `PixContainer`
   * Route: `/#/discover` - 
