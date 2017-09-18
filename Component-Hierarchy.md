@@ -34,15 +34,11 @@
       * Components:
         * `LikesViewContainer`
         * `CommentsViewContainer`
-**Note:** We have to show the same pix from two different places so maybe check the history(?) to structure the PixContainer and PixIndex
 
 
-
+**Note:** We have to show the same pix from two different places so maybe check the history(?) to structure the PixContainer and PixIndex/PixIndexItem
 
 ## Session
 * `SessionFormContainer` + `SessionForm`
   * Route: /#/login and /#/signup
   * State: `errors.login`
-
-
-
