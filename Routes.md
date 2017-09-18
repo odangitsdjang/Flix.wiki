@@ -21,7 +21,7 @@ following
 | followed_id | integer   | not null, indexed, foreign key     |
 | created_at  | datetime  | not null                           |
 | updated_at  | datetime  | not null                           |
-* index on [:follower_id, :followed_id], unique: true
+* index on `[:follower_id, :followed_id], unique: true`
 * both these foreign keys reference users
 
 refer to https://www.railstutorial.org/book/following_users if I need outside help
@@ -36,7 +36,7 @@ pix
 | image_url   | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-* author_id references users
+* `author_id` references users
 
 likes 
 ------
