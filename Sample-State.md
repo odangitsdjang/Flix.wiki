@@ -16,7 +16,7 @@
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
+        caption: "bluebirds also like blue potatoes",
         author_id: 25,
         image_url: "anotherurlfromassets",
         likes: 45,
@@ -28,7 +28,7 @@
       },
       3: {
         id: 3,
-        body: "mayhaps I will sleep for the winter",
+        caption: "mayhaps I will sleep for the winter",
         author_id: 25,
         image_url: "wowurlfromassets",
         likes: 16,
@@ -63,7 +63,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    pxForm: ["Form body cannot be blank"],
+    pixForm: ["Form body cannot be blank"],
     uploadPix: ["Invalid picture form"]
   },
   session: {
