@@ -28,8 +28,9 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-*  Bonus: Tags
-*  Bonus: Likes
-*  Bonus: Search Users
-*  Bonus: Discover
-*  Bonus: Notifications
+BONUS:
+1. Tags
+2. Likes
+3. Search Users
+4. Discover
+5. Notifications
