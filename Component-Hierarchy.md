@@ -13,6 +13,7 @@
     * `SessionButtonsContainer` + `SessionButtons`
       * State: `session`
     * Link to `ProfileViewContainer`
+    * Link to `HomeIndexContainer` Discover </Link>
 
 ## Home
 * `HomeIndexContainer` + `HomeIndex` + `PixContainer`
