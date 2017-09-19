@@ -29,5 +29,8 @@ Just need some ideas
 React.createClass ???
 
 
+## THURSDAY MORNING FINISH LANDING PAGE
+
+
 
 # CLOUDINARY, check under resources of full stack project
