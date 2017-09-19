@@ -8,6 +8,13 @@ You said that I should work on the discover feature and the home feature can be 
 ## How to fetch user and entities data efficiently 
 Just need some ideas
 
+## Models: 
+
+* polymorphic: true? 
+  * http://guides.rubyonrails.org/association_basics.html
+
+
+
 
 ## Infinite scroll: 
 * https://github.com/RealScout/redux-infinite-scroll
