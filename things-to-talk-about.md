@@ -7,3 +7,16 @@ You said that I should work on the discover feature and the home feature can be 
 
 ## How to fetch user and entities data efficiently 
 Just need some ideas
+
+
+## Infinite scroll: 
+* https://github.com/RealScout/redux-infinite-scroll
+
+* https://github.com/brigade/react-waypoint
+  * http://brigade.github.io/react-waypoint/#infinite-scroll
+
+## Git Branch helpful doc
+* https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches
+
+
+React.createClass ???
