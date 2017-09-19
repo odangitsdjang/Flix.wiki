@@ -27,3 +27,7 @@ Just need some ideas
 
 
 React.createClass ???
+
+
+
+# CLOUDINARY, check under resources of full stack project
