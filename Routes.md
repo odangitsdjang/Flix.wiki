@@ -7,7 +7,7 @@ API Endpoints
 * `GET /api/users/:id` - return a specific user's information (visiting a specific profile)
 * `POST /api/users`    - create a new user, and return new user's information 
 
-** BONUS **
+**BONUS**
 * `PATCH /api/user/:id`- update current user status/profile pic etc., and return user's new information 
 
 **`pix`**
