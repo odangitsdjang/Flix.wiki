@@ -4,7 +4,7 @@ Flix
 ---
 An app to view beautiful high quality pictures for professionals. 
 
-[Flix heroku](https://github.com/odangitsdjang/Flix/wiki/) NOT AVAILABLE YET
+[Flix heroku](https://flix1.herokuapp.com)
 
 * [MVP list](mvp-list)
 * [Schema](schema)
